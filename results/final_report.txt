@@ -1,0 +1,6 @@
+======================================================================
+FINAL PROJECT REPORT: RULE-BASED LOGO CLASSIFIER
+======================================================================
+
+
+ERROR: Custom Classifier results not found. Please run Step 2.

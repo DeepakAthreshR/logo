@@ -1,0 +1,19 @@
+{
+    "weights": {
+        "Mean_R": 0.5,
+        "StdDev_R": 2.0,
+        "Mean_G": 0.5,
+        "StdDev_G": 2.0,
+        "Mean_B": 0.5,
+        "StdDev_B": 2.0,
+        "Mean_L": 0.0,
+        "StdDev_L": 0.0,
+        "Entropy": -1.5,
+        "Edge_Density": -3.0,
+        "Uniformity_StdDev": 2.5
+    },
+    "threshold": -1.5596695783020031,
+    "direction": "less",
+    "accuracy": 0.6884848484848485,
+    "f1": 0.8018504240555128
+}
